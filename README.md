@@ -10,7 +10,7 @@ The project covers data preparation, exploratory analysis, performance evaluatio
 
 **[Explore the Live Dashboard](https://ruba-almns.github.io/Supply-Chain-Delivery-Performance-Analysis/)**
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](Dashboard.png)
 
 The dashboard features interactive reporting filters, key performance indicators, shipping method comparisons, geographic market performance, shipping duration distribution, and historical trends.
 
